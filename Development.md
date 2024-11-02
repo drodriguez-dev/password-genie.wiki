@@ -1,5 +1,5 @@
 # Architecture
-This is a **n-layer** solution that provides a way to generate passwords using different strategies. The solution is divided into the following layers:
+This is a **n-layer** solution that provides a way to generate passwords using different strategies. The solution is divided into the following layers.
 
 ## Crosscutting Layer
 Provides the common classes (logic & [POCO](https://en.wikipedia.org/wiki/Plain_old_CLR_object)) for the solution. Only non-specific classes are included in this layer.
