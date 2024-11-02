@@ -1,4 +1,3 @@
-# Password *Genie*rator
 Solution to generate passwords using different algorithms: randomized, dictionary. The purpose of this project is to provide a way to generate easy to remember and type passwords but that are difficult to guess.
 
 ## Generation usage
