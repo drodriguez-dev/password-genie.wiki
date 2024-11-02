@@ -1,1 +1,1 @@
-**Password Genie** - Password *genie*ration based on fictional words.
+**Password Genie** - Password *genie*ration solution based on fictional words.
