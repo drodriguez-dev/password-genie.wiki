@@ -9,6 +9,7 @@ Provides the common classes (logic & [POCO](https://en.wikipedia.org/wiki/Plain_
 ## Data Access layer
 Provides the data access to the dictionary file. Its main purpose is to read the data requested by the logic layer.
   - *pg-data-files*: Data access methods for managing files (dictionaries, word trees, ...). Any other dictionary type can be implemented here.
+
 Only application files are managed in the data access layer. Files **provided** by external actors are managed in the interface layer. As an example, the word tree files are managed in the data access layer to load them and use them in the logic layer. The **extract** command uses a dictionary file provided by the user, so it's managed in the interface layer. It also generates a word tree file that will be send to the interface layer and then saved into a file.
 
 ## Logic layer
