@@ -1,10 +1,10 @@
 # Architecture
-This is a **n-layer** solution that provides a way to generate passwords using different strategies. The solution is divided into the following layers.
+This is a **n-layer** solution that provides a way to generate passwords using different strategies. The solution is divided into the following layers, from bottom to top.
 
 ## Crosscutting Layer
-Provides the common classes (logic & [POCO](https://en.wikipedia.org/wiki/Plain_old_CLR_object)) for the solution. Only non-specific classes are included in this layer.
-  - *pg-shared*: This project contains the common classes for the solution.
+Provides the common classes ([POCO](https://en.wikipedia.org/wiki/Plain_old_CLR_object) & logic) for the solution. Only non-specific classes are included in this layer.
   - *pg-entities*: This project contains the entities for the solution. Only the entities that must traverse all the layers are included here.
+  - *pg-shared*: This project contains the common logic that can be used in any layer. Only the logic that it's expected to be called from any layer goes here.
 
 ## Data Access layer
 Provides the data access to the dictionary file. Its main purpose is to read the data requested by the logic layer.
